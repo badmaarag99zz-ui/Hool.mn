@@ -1,12 +1,20 @@
 # hool.mn
-Production-ready Next.js starter for an AI recipe site.
 
-## Run
-1. Install Node.js 20+.
+Гэрт байгаа орцын зураг эсвэл бичвэрээс AI ашиглан хоолны санаа, жор гаргадаг Next.js сайт.
+
+## GitHub дээрээс ажиллуулах
+
+1. Node.js 20+ суулгана.
 2. `npm install`
-3. Copy `.env.example` to `.env.local`.
-4. Put your OpenAI API key in `OPENAI_API_KEY`.
-5. `npm run dev` for local development or `npm run build && npm start` for production.
+3. `.env.example` файлыг `.env.local` болгон хуулна.
+4. `.env.local` дотор `OPENAI_API_KEY=...` гэж өөрийн API key-г оруулна.
+5. `npm run dev`
+6. Browser дээр `http://localhost:3000` нээнэ.
 
-## Deploy
-Deploy this project to any Next.js-compatible host. Add `OPENAI_API_KEY` as a server-side environment variable. Then connect the `hool.mn` domain in the host's domain settings and update the DNS records at the domain registrar.
+## Production
+
+Hosting дээр `OPENAI_API_KEY`-г Environment Variable болгон нэмээд:
+`npm run build`
+`npm start`
+
+API key-г хэзээ ч GitHub repository-д commit хийж болохгүй.
